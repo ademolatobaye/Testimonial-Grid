@@ -1,0 +1,235 @@
+.parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: whitesmoke;
+}
+.box1{
+    position: absolute;
+    height: 30%;
+    width: 25%;
+    border-radius: 5px;
+    background-color: rgb(113, 32, 172);
+    top: 20%;
+    left: 25%;
+}
+.quoteimg{
+    position: absolute;
+    height: 30%;
+    top: 0;
+    right: 10%;
+}
+.danimg{
+    position: absolute;
+    height: 15%;
+    top: 15%;
+    left: 10%;
+    border-radius: 30px;
+    border: 1px solid white;
+}
+.par1{
+    position: absolute;
+    top: 3%;
+    left: 20%;
+    color: rgba(255, 255, 255, 0.8);
+}
+.dan{
+    font-size: 0.55em;
+    font-weight: 550;
+}
+.ver1{
+    font-size: 0.55em;
+}
+.rec{
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    font-size: 0.7em;
+    color: rgba(255, 255, 255, 0.9);
+}
+.emt{
+    position: absolute;
+    left: 10%;
+    top: 66%;
+    font-size: 0.5em;
+    color: rgba(255, 255, 255, 0.8);
+}
+.box2{
+    position: absolute;
+    height: 30%;
+    width: 11%;
+    top: 20%;
+    left: 51%;
+    border-radius: 5px;
+    background-color: rgb(46, 73, 95);
+}
+.jonimg{
+    position: absolute;
+    height: 15%;
+    top: 15%;
+    left: 10%;
+    border-radius: 30px;
+}
+.par2{
+    position: absolute;
+    top: 3%;
+    left: 35%;
+    color: rgba(255, 255, 255, 0.9);
+}
+.jon{
+    font-size: 0.55em;
+    font-weight: 550;
+}
+.ver2{
+    font-size: 0.55em;
+}
+.team{
+    position: absolute;
+    top: 37%;
+    left: 12%;
+    font-size: 0.7em;
+    font-weight: 550;
+    color: rgba(255, 255, 255, 0.9);
+}
+.start{
+    position: absolute;
+    top: 65%;
+    left: 12%;
+    font-size: 0.5em;
+    color: rgba(255, 255, 255, 0.9);
+}
+.box3{
+    position: absolute;
+    height: 62%;
+    width: 12%;
+    top: 20%;
+    left: 63%;
+    border-radius: 5px;
+    background-color: white;
+}
+.kiraimg{
+    position: absolute;
+    height: 7%;
+    top: 5%;
+    left: 10%;
+    border-radius: 30px;
+}
+.par3{
+    position: absolute;
+    top: 0%;
+    left: 35%;
+    color: rgb(46, 73, 95);
+}
+.kira{
+    font-size: 0.55em;
+    font-weight: 550;
+}
+.ver3{
+    font-size: 0.55em;
+}
+.such{
+    position: absolute;
+    top: 20%;
+    left: 15%;
+    font-size: 0.7em;
+    font-weight: 550;
+    color: rgb(46, 73, 95);
+}
+.be{
+    position: absolute;
+    top: 33%;
+    left: 12%;
+    font-size: 0.55em;
+    color: rgb(46, 73, 95);
+}
+.box4{
+    position: absolute;
+    height: 30%;
+    width: 11%;
+    left: 25%;
+    top: 52%;
+    border-radius: 5px;
+    background-color: white;
+}
+.jeanimg{
+    position: absolute;
+    height: 15%;
+    top: 15%;
+    left: 10%;
+    border-radius: 30px;
+}
+.par4{
+    position: absolute;
+    top: 3%;
+    left: 35%;
+    color: rgb(46, 73, 95);
+}
+.jean{
+    font-size: 0.55em;
+    font-weight: 550;
+}
+.ver4{
+    font-size: 0.55em;
+}
+.over{
+    position: absolute;
+    top: 37%;
+    left: 12%;
+    font-size: 0.7em;
+    font-weight: 550;
+    color: rgb(46, 73, 95);
+}
+.thank{
+    position: absolute;
+    top: 65%;
+    left: 12%;
+    font-size: 0.5em;
+    color: rgb(46, 73, 95);
+}
+.box5{
+    position: absolute;
+    height: 30%;
+    width: 25%;
+    top: 52%;
+    left: 37%;
+    border-radius: 5px;
+    background-color: rgb(39, 20, 39);
+}
+.patimg{
+    position: absolute;
+    height: 15%;
+    top: 15%;
+    left: 10%;
+    border-radius: 30px;
+    border: 1px solid rgb(113, 32, 172);
+}
+.par5{
+    position: absolute;
+    top: 3%;
+    left: 20%;
+    color: rgba(255, 255, 255, 0.8);
+}
+.pat{
+    font-size: 0.55em;
+    font-weight: 550;
+}
+.ver5{
+    font-size: 0.55em;
+}
+.awe{
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    font-size: 0.7em;
+    color: rgba(255, 255, 255, 0.9);
+}
+.staff{
+    position: absolute;
+    left: 10%;
+    top: 66%;
+    font-size: 0.5em;
+    color: rgba(255, 255, 255, 0.8);
+}
+
